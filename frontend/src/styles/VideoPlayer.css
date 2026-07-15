@@ -1,0 +1,6 @@
+.video-el {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}

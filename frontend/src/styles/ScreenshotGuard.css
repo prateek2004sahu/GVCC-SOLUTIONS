@@ -1,0 +1,75 @@
+.screenshot-guard {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--ink);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.guard-surface {
+  position: relative;
+  transition: filter 0.2s ease;
+}
+
+.guard-surface.is-blurred {
+  filter: blur(22px) brightness(0.6);
+}
+
+.watermark-grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  pointer-events: none;
+}
+
+.watermark-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-22deg);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.16);
+  text-align: center;
+  padding: 4px;
+  white-space: nowrap;
+}
+
+.guard-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(28, 35, 51, 0.35);
+  z-index: 5;
+}
+
+.guard-overlay-card {
+  background: rgba(20, 24, 36, 0.92);
+  border: 1px solid rgba(217, 164, 65, 0.5);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  max-width: 320px;
+  text-align: center;
+}
+
+.guard-overlay-title {
+  margin: 0 0 4px;
+  color: var(--amber);
+  font-weight: 600;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+.guard-overlay-text {
+  margin: 0;
+  color: var(--paper);
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
